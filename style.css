@@ -1,0 +1,56 @@
+body{
+    background-color: #F5F5F5;
+    font-family: Arial;
+}
+
+h1{
+    background-color: #111827;
+    color: white;
+    font-size: 40px;
+}
+
+nav{
+    background-color: #111827;
+}
+
+
+a{
+    color: lightgray;
+    font-size: 20px;
+}
+
+h2{
+    color: #111827;
+    font-size: 30px;
+}
+
+h3{
+    color: white;
+    font-size: 25px;
+}
+
+p{
+    color: black;
+    font-size: 18px;
+}
+
+table{
+    background-color: lightgrey;
+}
+
+th{
+    background-color: #111827;
+    color: white;
+}
+
+td{
+    color: black;
+}
+
+footer{
+    background-color: lightgray;
+}
+
+hr{
+    color: black;
+}
